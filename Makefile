@@ -1,6 +1,9 @@
-ifeq ($(strip $(DEVKITPRO)),)
-$(error "Please set DEVKITPRO in your environment. export DEVKITPRO=<path to>devkitPro")
-endif
+export BLOCKSDS                 ?= /opt/blocksds/core
+export BLOCKSDSEXT              ?= /opt/blocksds/external
+
+export WONDERFUL_TOOLCHAIN      ?= /opt/wonderful
+
+export PREFIX                   ?= /opt/wonderful/toolchain/arm-none-eabi-
 
 export TOPDIR	:=	$(CURDIR)
 
